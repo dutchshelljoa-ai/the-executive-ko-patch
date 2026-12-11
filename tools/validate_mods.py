@@ -146,8 +146,16 @@ def validate_target(target_dir):
         if os.path.isfile(sp_path):
             try:
                 sp = json.load(open(sp_path, "r", encoding="utf-8"))
-                if not sp.get("title") or not sp.get("description"):
+                title = sp.get("title")
+                desc = sp.get("description")
+                if not title or not desc:
                     mod_errors.append("Gate7: SteamParams missing title/description")
+                else:
+                    bad_sp_hangul = sorted({ch for ch in title if 0xAC00 <= ord(ch) <= 0xD7A3 and ch not in wl_hangul})
+                    if bad_sp_hangul:
+                        mod_errors.append(
+                            f"Gate7: Out-of-1986 Hangul in SteamParams title: {''.join(bad_sp_hangul)} | {title}"
+                        )
             except Exception as e:
                 mod_errors.append(f"Gate7: SteamParams parse error {e}")
 

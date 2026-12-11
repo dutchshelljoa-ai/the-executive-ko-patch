@@ -60,6 +60,44 @@ def write_json(path, obj):
         json.dump(obj, f, ensure_ascii=False, indent=4)
 
 
+REPO_URL = "https://github.com/dutchshelljoa-ai/the-executive-ko-patch"
+
+SUITE_MODULES = [
+    ("1/4 코어 (Core · 27행)", "메인 메뉴 · 난이도 · 설정 · 모드 UI"),
+    ("2/4 핵심 UI · 사건 · IP (Shared · 1,604행)", "용어 통일 · 사건 · 튜토리얼 · IP · 샌드박스"),
+    ("3/4 할리우드 (Hollywood · 1,343행)", "파손 영화 1,285편 복구 · 미국 배급사 57곳 · 감독명 1건"),
+    ("4/4 차이나우드 (Chinawood · 6,423행)", "미번역 영화 6,361편 완역 · 중국 배급사 62곳"),
+]
+
+
+def format_steam_description(summary, bullets, current_idx):
+    bullet_lines = "\n".join(f"[*]{b}" for b in bullets)
+    suite_lines = []
+    for idx, (label, scope) in enumerate(SUITE_MODULES):
+        marker = " [b]◀ 현재 모듈[/b]" if idx == current_idx else ""
+        suite_lines.append(f"[*][b]{label}[/b] — {scope}{marker}")
+    suite_block = "\n".join(suite_lines)
+    return (
+        f"[b]{summary}[/b]\n\n"
+        "[h2]주요 개선 사항[/h2]\n"
+        "[list]\n"
+        f"{bullet_lines}\n"
+        "[/list]\n\n"
+        "[h2]함께 구독할 4종 구성[/h2]\n"
+        "[list]\n"
+        f"{suite_block}\n"
+        "[/list]\n\n"
+        "[h2]특징 및 호환성[/h2]\n"
+        "[list]\n"
+        "[*]1,986자 정적 폰트 무결점 검증 → [b]창작마당 단독 구독만으로[/b] 글자 깨짐(□) 없음\n"
+        "[*]원본 Data/ 무수정 · 기존 세이브 및 게임 업데이트 호환\n"
+        "[/list]\n\n"
+        "[h2]선택형 확장 (BepInEx 동적 폰트 & UX)[/h2]\n"
+        "11,172자 직접 입력 한글 렌더링, 영문 UI 상태 언어 드롭다운 '한국어' 표기, 한국식 날짜 어순(1970년 1월), 동적 조사 자동 보정이 추가로 필요하면 아래 GitHub에서 선택형 애드온을 받을 수 있습니다.\n"
+        f"[url={REPO_URL}]GitHub 저장소 · 원클릭 설치기[/url]"
+    )
+
+
 def load_json_opt(rel):
     p = os.path.join(WORK_DIR, rel)
     if not os.path.isfile(p):
@@ -74,13 +112,14 @@ def build_core():
         os.path.join(mdir, "SteamParams.json"),
         {
             "title": "[한국어 개선 패치 1/4] 코어 메뉴 & 설정 (Korean Improvement - Core)",
-            "description": (
-                "The Executive 한국어 개선 패치 4종 컬렉션 중 [1/4 코어] 모듈입니다.\n"
-                "- 메인 메뉴, 난이도, 설정, 모드 관리자 UI 오타/오역/이스케이프 오류 수정\n"
-                "- 언어 설정 '한국인' -> '한국어' 교정\n"
-                "- 1,986자 정적 폰트 무결점 검증 완료 (창작마당 단독 사용 가능)\n\n"
-                "※ 4개 모듈(Core / Shared / Hollywood / Chinawood)을 모두 구독·활성화하면 전체 개선 패치가 적용됩니다.\n"
-                "※ 선택형 BepInEx 동적 폰트 & UX 애드온(11,172자 한글 입력·한국식 날짜·자동 조사): https://github.com/dutchshelljoa-ai/the-executive-ko-patch"
+            "description": format_steam_description(
+                "The Executive 한국어 개선 패치 4종 컬렉션 중 [1/4 코어] 모듈입니다. 메인 메뉴, 난이도 선택, 환경 설정, 모드 관리자 UI를 교정합니다.",
+                [
+                    "언어 설정 '한국인' → '한국어' 교정 (영문 UI 드롭다운 안전 유지)",
+                    "메인 메뉴·모드 창 오타(`위치ye`) 및 리터럴 줄바꿈(`\\n`) 노출 수정",
+                    "샌드박스 난이도 안내, 베이징 표기, 컨텍스트 이름(`코어 (메뉴)`) 정비",
+                ],
+                0,
             ),
         },
     )
@@ -109,13 +148,15 @@ def build_shared():
         os.path.join(mdir, "SteamParams.json"),
         {
             "title": "[한국어 개선 패치 2/4] 핵심 UI · 튜토리얼 · IP (Korean Improvement - Shared)",
-            "description": (
-                "The Executive 한국어 개선 패치 4종 컬렉션 중 [2/4 핵심 UI & 시스템] 모듈입니다.\n"
-                "- 핵심 용어 통일 (소다미터/소다 점수, 평판, 무한 모드, 로미상, 박스 오피스, 평론가)\n"
-                "- 번역 누락, 깨진 플레이스홀더({movie title}), 하드코딩(TIM), 어색한 기계번역 사건·IP·튜토리얼 전면 교정\n"
-                "- IP 라이선스(1,613행) 및 샌드박스 영화(로켓 펜던트 오역 등) 다듬기\n"
-                "- 1,986자 정적 폰트 무결점 검증 완료 (창작마당 단독 사용 가능)\n\n"
-                "※ 선택형 BepInEx 동적 폰트 애드온 & 안내: https://github.com/dutchshelljoa-ai/the-executive-ko-patch"
+            "description": format_steam_description(
+                "The Executive 한국어 개선 패치 4종 컬렉션 중 [2/4 핵심 UI · 사건 · IP] 모듈입니다. 본편 핵심 용어와 인게임 텍스트 전반을 통일·윤문합니다.",
+                [
+                    "핵심 용어 통일: 소다미터/소다 점수, 아보카도, 평판, 무한 모드, 로미상, 박스 오피스, 평론가",
+                    "번역 누락 보완, 깨진 플레이스홀더({movie title} → {2})·하드코딩(TIM → {0}) 및 오역 교정",
+                    "어색한 기계번역 사건·튜토리얼·IP UI 문장 전면 윤문",
+                    "IP 라이선스(1,286행) 및 샌드박스 영화(208행, Locket → 로켓 펜던트 등) 교정",
+                ],
+                1,
             ),
         },
     )
@@ -139,12 +180,14 @@ def build_hollywood():
         os.path.join(mdir, "SteamParams.json"),
         {
             "title": "[한국어 개선 패치 3/4] 할리우드 영화 & 배급사 (Korean Improvement - Hollywood)",
-            "description": (
-                "The Executive 한국어 개선 패치 4종 컬렉션 중 [3/4 할리우드] 모듈입니다.\n"
-                "- 바닐라에서 로마자·미번역·LLM 설명문·한자 혼입으로 파손된 할리우드 영화 제목 1,289편 전면 복구\n"
-                "- 미국 패러디 배급사 62곳 한국어화 및 감독 이름 버그 1건 수정\n"
-                "- 1,986자 정적 폰트 무결점 검증 완료 (창작마당 단독 사용 가능)\n\n"
-                "※ 선택형 BepInEx 동적 폰트 애드온 & 안내: https://github.com/dutchshelljoa-ai/the-executive-ko-patch"
+            "description": format_steam_description(
+                "The Executive 한국어 개선 패치 4종 컬렉션 중 [3/4 할리우드] 모듈입니다. 파손된 할리우드 영화 제목과 미국 배급사 명칭을 전면 복구합니다.",
+                [
+                    "바닐라에서 로마자·미번역·LLM 설명문·한자 혼입으로 파손된 할리우드 영화 제목 1,285편 복구",
+                    "미국 패러디 배급사 57곳 한국어화 (국내 관용 표기·패러디 감각 반영)",
+                    "감독 이름 화살표 잔재 버그 1건 수정",
+                ],
+                2,
             ),
         },
     )
@@ -168,12 +211,14 @@ def build_chinawood():
         os.path.join(mdir, "SteamParams.json"),
         {
             "title": "[한국어 개선 패치 4/4] 차이나우드 전면 한글화 (Korean Improvement - Chinawood)",
-            "description": (
-                "The Executive 한국어 개선 패치 4종 컬렉션 중 [4/4 차이나우드] 모듈입니다.\n"
-                "- 바닐라에서 100% 영문 미번역 상태였던 차이나우드 영화 6,375편 전면 한글화 (중문 원제·영제 대조 번역)\n"
-                "- 중국 배급사 62곳 한국어화\n"
-                "- 1,986자 정적 폰트 무결점 검증 완료 (창작마당 단독 사용 가능)\n\n"
-                "※ 선택형 BepInEx 동적 폰트 애드온 & 안내: https://github.com/dutchshelljoa-ai/the-executive-ko-patch"
+            "description": format_steam_description(
+                "The Executive 한국어 개선 패치 4종 컬렉션 중 [4/4 차이나우드] 모듈입니다. 바닐라에서 100% 영문 미번역 상태였던 차이나우드 데이터를 전면 한글화합니다.",
+                [
+                    "차이나우드 영화 제목 6,361편 전면 한글화 (중문 원제·영제 대조 및 국내 개봉명 반영)",
+                    "중국 배급사 62곳 한국어화",
+                    "CJK/가나 누출 및 미지원 문자 0건으로 바닐라 폰트에서도 깔끔하게 출력",
+                ],
+                3,
             ),
         },
     )

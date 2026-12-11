@@ -1,3 +1,5 @@
+![The Executive 한국어 개선 패치](workshop/SteamCollection_Banner.png)
+
 # The Executive 한국어 개선 패치 (방식 B)
 
 **Steam 창작마당 호환 4종 모드(총 9,397행)**와 **선택형 BepInEx 동적 폰트 & UX 플러그인**을 결합한 *The Executive: Movie Studio Tycoon* 한국어 개선 패치입니다.
@@ -88,12 +90,12 @@ Install_TheExecutive_KO.cmd -Mode All -GameRoot "D:\Games\The Executive" -NoPaus
 
 ## 6. Steam 창작마당 게시 & 컬렉션 구성 가이드
 
-4개 모듈 모두 `SteamParams.json`과 512×512 `SteamPreview.png`가 포함되어 있어 게임 내 모더 기능으로 바로 게시할 수 있습니다.
+4개 모듈 모두 BBCode 안내문(`SteamParams.json`)과 512×512 한국어 개선 썸네일(`SteamPreview.png`)이 포함되어 있어 게임 내 모더 기능으로 바로 게시할 수 있으며, 통합 컬렉션용 이미지와 BBCode 템플릿도 [`workshop/`](workshop/)에 준비되어 있습니다.
 
 1. 4개 모드 폴더가 `<게임 폴더>\Mods\`에 설치된 상태에서 게임 실행
 2. 메인 메뉴 → **모드 (Mods)** → 우측 상단 **모더 보기 (Modder View)** 활성화
 3. 4개 모듈 각각의 **게시하기 (Publish)** 버튼 클릭 *(게시 시 각 폴더에 `SteamId.json`이 자동 생성됩니다)*
-4. Steam 창작마당 웹페이지에서 **"컬렉션 만들기"**로 4개 아이템을 1개 컬렉션으로 묶어 배포
+4. Steam 창작마당 컬렉션 페이지([AppID 2315430](https://steamcommunity.com/sharedfiles/editcollection/?appid=2315430))에서 `workshop/SteamCollection_Icon.png`·[`workshop/COLLECTION_POST_BBCODE.txt`](workshop/COLLECTION_POST_BBCODE.txt)를 적용해 4종 통합 컬렉션으로 게시 — 상세 체크리스트: [`workshop/WORKSHOP_PUBLISH_GUIDE.md`](workshop/WORKSHOP_PUBLISH_GUIDE.md)
 
 ---
 
