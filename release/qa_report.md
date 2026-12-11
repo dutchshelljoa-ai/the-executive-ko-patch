@@ -4,25 +4,25 @@
 - **창작마당 4종 모드 합산 오버라이드 행 수**: `9,397`행 (Diff 기반 `id,ko` 방식, 원본 `Data/` 무수정)
 - **정적 폰트 화이트리스트**: `sharedassets3.assets` (`NOTOSANSKR BASE` + 하위 7개 아틀라스 + `LANGUAGE_FALLBACK`) 추출 기준 한글 **1,986자**, 비한글 **11,083자**
 - **릴리스 아카이브**:
-  - `TheExecutive_KO_Workshop_4Mods_v1.0.zip`: `1,296,672` bytes
+  - `TheExecutive_KO_Workshop_4Mods_v1.0.zip`: `1,190,050` bytes
   - `TheExecutive_KO_DynamicFont_BepInEx_v1.0.zip`: `646,950` bytes (`TheExecutive_KO_DynamicFont.dll`: `14,848` bytes + BepInEx 5.4.23.5)
 
 ## 2. 모듈별 상세 내역
-### `TheExecutive_KO_Core` (27 overrides, SteamPreview.png: 260,454 bytes)
+### `TheExecutive_KO_Core` (27 overrides, SteamPreview.png: 235,554 bytes)
 - `Localization/Core_ko.csv`: `27`행
 - `Bootstrap/Localization/CoreContext.csv`: `1`행
 
-### `TheExecutive_KO_Shared` (1,604 overrides, SteamPreview.png: 273,271 bytes)
+### `TheExecutive_KO_Shared` (1,604 overrides, SteamPreview.png: 249,558 bytes)
 - `Localization/Shared_IP_ko.csv`: `1,286`행
 - `Localization/Shared_Main_ko.csv`: `110`행
 - `Localization/Shared_Sandbox_ko.csv`: `208`행
 
-### `TheExecutive_KO_Hollywood` (1,343 overrides, SteamPreview.png: 285,459 bytes)
+### `TheExecutive_KO_Hollywood` (1,343 overrides, SteamPreview.png: 258,702 bytes)
 - `Localization/Hollywood_Distributors_ko.csv`: `57`행
 - `Localization/Hollywood_Movies_ko.csv`: `1,285`행
 - `Localization/Hollywood_Talents_ko.csv`: `1`행
 
-### `TheExecutive_KO_Chinawood` (6,423 overrides, SteamPreview.png: 308,113 bytes)
+### `TheExecutive_KO_Chinawood` (6,423 overrides, SteamPreview.png: 277,215 bytes)
 - `Localization/Chinawood_Distributors_ko.csv`: `62`행
 - `Localization/Chinawood_Movies_ko.csv`: `6,361`행
 

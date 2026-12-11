@@ -13,6 +13,9 @@ work/
 release/*.zip
 release/SHA256SUMS.txt
 
+# Steam Workshop local published IDs
+SteamId.json
+
 # OS & editor artifacts
 .DS_Store
 Thumbs.db

@@ -10,6 +10,20 @@
 
 ---
 
+## Steam 창작마당 바로가기
+
+| 모듈 | 창작마당 링크 |
+|---|---|
+| **1/4 코어 메뉴 & 설정** (`Core`) | https://steamcommunity.com/sharedfiles/filedetails/?id=3854359629 |
+| **2/4 핵심 UI · 사건 · IP** (`Shared`) | https://steamcommunity.com/sharedfiles/filedetails/?id=3854359658 |
+| **3/4 할리우드 영화 & 배급사** (`Hollywood`) | https://steamcommunity.com/sharedfiles/filedetails/?id=3854359691 |
+| **4/4 차이나우드 전면 한글화** (`Chinawood`) | https://steamcommunity.com/sharedfiles/filedetails/?id=3854359720 |
+| **4종 통합 컬렉션** *(모두 구독)* | https://steamcommunity.com/sharedfiles/filedetails/?id=3854359747 |
+
+*(참고: 통합 컬렉션은 작성자 웹 승인 상태에 따라 공개 전환되며, 개별 4종 모드는 즉시 구독 가능합니다.)*
+
+---
+
 ## 1. 원클릭 자동 설치 (추천)
 
 1. [GitHub Releases 최신 릴리스](../../releases/latest)에서 **`Install_TheExecutive_KO.cmd`** 파일을 내려받아 실행합니다.
@@ -90,12 +104,10 @@ Install_TheExecutive_KO.cmd -Mode All -GameRoot "D:\Games\The Executive" -NoPaus
 
 ## 6. Steam 창작마당 게시 & 컬렉션 구성 가이드
 
-4개 모듈 모두 BBCode 안내문(`SteamParams.json`)과 512×512 한국어 개선 썸네일(`SteamPreview.png`)이 포함되어 있어 게임 내 모더 기능으로 바로 게시할 수 있으며, 통합 컬렉션용 이미지와 BBCode 템플릿도 [`workshop/`](workshop/)에 준비되어 있습니다.
+4개 모듈은 공식 Steamworks UGC API([`tools/publish_workshop.py`](tools/publish_workshop.py))를 통해 창작마당에 게시 완료되었으며, 통합 컬렉션 키트도 [`workshop/`](workshop/)에 포함되어 있습니다.
 
-1. 4개 모드 폴더가 `<게임 폴더>\Mods\`에 설치된 상태에서 게임 실행
-2. 메인 메뉴 → **모드 (Mods)** → 우측 상단 **모더 보기 (Modder View)** 활성화
-3. 4개 모듈 각각의 **게시하기 (Publish)** 버튼 클릭 *(게시 시 각 폴더에 `SteamId.json`이 자동 생성됩니다)*
-4. Steam 창작마당 컬렉션 페이지([AppID 2315430](https://steamcommunity.com/sharedfiles/editcollection/?appid=2315430))에서 `workshop/SteamCollection_Icon.png`·[`workshop/COLLECTION_POST_BBCODE.txt`](workshop/COLLECTION_POST_BBCODE.txt)를 적용해 4종 통합 컬렉션으로 게시 — 상세 체크리스트: [`workshop/WORKSHOP_PUBLISH_GUIDE.md`](workshop/WORKSHOP_PUBLISH_GUIDE.md)
+- 게시 현황 및 통합 컬렉션(`3854359747`) 최종 공개 전환 안내: [`workshop/WORKSHOP_PUBLISH_GUIDE.md`](workshop/WORKSHOP_PUBLISH_GUIDE.md)
+- 통합 컬렉션 BBCode 원문: [`workshop/COLLECTION_POST_BBCODE.txt`](workshop/COLLECTION_POST_BBCODE.txt)
 
 ---
 

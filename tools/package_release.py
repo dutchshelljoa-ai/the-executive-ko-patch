@@ -481,9 +481,17 @@ def deploy_mods_to_game():
     for mn in MOD_NAMES:
         src = os.path.join(MODS_DIR, mn)
         dst = os.path.join(GAME_MODS_DIR, mn)
+        steam_id_path = os.path.join(dst, "SteamId.json")
+        saved_steam_id = None
+        if os.path.isfile(steam_id_path):
+            with open(steam_id_path, "rb") as f:
+                saved_steam_id = f.read()
         if os.path.exists(dst):
             shutil.rmtree(dst)
         shutil.copytree(src, dst)
+        if saved_steam_id is not None:
+            with open(os.path.join(dst, "SteamId.json"), "wb") as f:
+                f.write(saved_steam_id)
         print(f"Deployed {mn} -> {dst}")
 
 

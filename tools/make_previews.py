@@ -27,76 +27,61 @@ SQUARE_CARDS = [
     {
         "out": os.path.join(MODS_DIR, "TheExecutive_KO_Core", "SteamPreview.png"),
         "plate": "core.png",
-        "badge": "MODULE 1/4 · CORE",
-        "eyebrow": "THE EXECUTIVE",
-        "title": "한국어 개선 패치",
-        "sub": "코어 메뉴 & 설정",
-        "tags": "메인 메뉴 · 난이도 · 설정 · 모드 UI",
-        "footer": "1,986자 정적 폰트 무결점 · 27행",
-        "accent": "#E8C15A",
-        "accent_rgb": "232, 193, 90",
-        "pill_fg": "#12100A",
-        "glow": "rgba(232, 193, 90, 0.16)",
+        "badge": "1/4 코어 · CORE",
+        "sub": "코어 메뉴 · 설정",
+        "footer": "1,986자 폰트 0깨짐 검증",
+        "accent": "#F4CE6A",
+        "accent_rgb": "244, 206, 106",
+        "pill_fg": "#121007",
+        "glow": "rgba(244, 206, 106, 0.22)",
         "is_wide_plate": False,
     },
     {
         "out": os.path.join(MODS_DIR, "TheExecutive_KO_Shared", "SteamPreview.png"),
         "plate": "shared.png",
-        "badge": "MODULE 2/4 · SHARED",
-        "eyebrow": "THE EXECUTIVE",
-        "title": "한국어 개선 패치",
+        "badge": "2/4 핵심 UI · SHARED",
         "sub": "핵심 UI · 사건 · IP",
-        "tags": "용어 통일 · 튜토리얼 · IP 1,286 · 샌드박스",
-        "footer": "1,986자 정적 폰트 무결점 · 1,604행",
+        "footer": "1,986자 폰트 0깨짐 검증",
         "accent": "#4ADE80",
         "accent_rgb": "74, 222, 128",
-        "pill_fg": "#07180E",
-        "glow": "rgba(74, 222, 128, 0.15)",
+        "pill_fg": "#05190C",
+        "glow": "rgba(74, 222, 128, 0.20)",
         "is_wide_plate": False,
     },
     {
         "out": os.path.join(MODS_DIR, "TheExecutive_KO_Hollywood", "SteamPreview.png"),
         "plate": "hollywood.png",
-        "badge": "MODULE 3/4 · HOLLYWOOD",
-        "eyebrow": "THE EXECUTIVE",
-        "title": "한국어 개선 패치",
-        "sub": "할리우드 영화 & 배급사",
-        "tags": "파손 영화 1,285편 복구 · 미국 배급사 57곳",
-        "footer": "1,986자 정적 폰트 무결점 · 1,343행",
+        "badge": "3/4 할리우드 · HOLLYWOOD",
+        "sub": "할리우드 1,285편 복구",
+        "footer": "1,986자 폰트 0깨짐 검증",
         "accent": "#FB7185",
         "accent_rgb": "251, 113, 133",
-        "pill_fg": "#1C080C",
-        "glow": "rgba(251, 113, 133, 0.16)",
+        "pill_fg": "#1D060A",
+        "glow": "rgba(251, 113, 133, 0.20)",
         "is_wide_plate": False,
     },
     {
         "out": os.path.join(MODS_DIR, "TheExecutive_KO_Chinawood", "SteamPreview.png"),
         "plate": "chinawood.png",
-        "badge": "MODULE 4/4 · CHINAWOOD",
-        "eyebrow": "THE EXECUTIVE",
-        "title": "한국어 개선 패치",
-        "sub": "차이나우드 전면 한글화",
-        "tags": "미번역 영화 6,361편 완역 · 중국 배급사 62곳",
-        "footer": "1,986자 정적 폰트 무결점 · 6,423행",
+        "badge": "4/4 차이나우드 · CHINAWOOD",
+        "sub": "차이나우드 6,361편 완역",
+        "footer": "1,986자 폰트 0깨짐 검증",
         "accent": "#FBBF24",
         "accent_rgb": "251, 191, 36",
-        "pill_fg": "#1B1204",
-        "glow": "rgba(251, 191, 36, 0.16)",
+        "pill_fg": "#1B1103",
+        "glow": "rgba(251, 191, 36, 0.20)",
         "is_wide_plate": False,
     },
     {
         "out": os.path.join(WORKSHOP_DIR, "SteamCollection_Icon.png"),
         "plate": "collection.png",
-        "badge": "STEAM WORKSHOP COLLECTION · 4종 통합",
-        "eyebrow": "THE EXECUTIVE",
-        "title": "한국어 개선 패치",
-        "sub": "완전판 통합 컬렉션",
-        "tags": "총 9,397행 · 4종 원클릭 구독",
-        "footer": "1,986자 정적 폰트 0깨짐 검증",
-        "accent": "#F0C964",
-        "accent_rgb": "240, 201, 100",
-        "pill_fg": "#151107",
-        "glow": "rgba(240, 201, 100, 0.18)",
+        "badge": "4종 통합 · COLLECTION",
+        "sub": "총 9,397행 · 원클릭 구독",
+        "footer": "1,986자 폰트 0깨짐 검증",
+        "accent": "#F4CE6A",
+        "accent_rgb": "244, 206, 106",
+        "pill_fg": "#141006",
+        "glow": "rgba(244, 206, 106, 0.24)",
         "is_wide_plate": True,
     },
 ]
@@ -132,11 +117,11 @@ def build_square_html(cfg):
     plate_uri = Path(os.path.join(PLATES_DIR, cfg["plate"])).as_uri()
     bg_pos = "center 18%" if cfg["is_wide_plate"] else "center center"
     scrim = (
-        "linear-gradient(180deg, rgba(8,11,18,0.42) 0%, rgba(8,11,18,0.72) 28%, rgba(8,11,18,0.82) 56%, rgba(8,11,18,0.84) 100%)"
+        "linear-gradient(180deg, rgba(7,10,16,0.44) 0%, rgba(7,10,16,0.78) 28%, rgba(7,10,16,0.84) 68%, rgba(7,10,16,0.88) 100%)"
         if cfg["is_wide_plate"]
-        else "radial-gradient(circle at 50% 48%, rgba(7,10,16,0.76) 0%, rgba(7,10,16,0.58) 54%, rgba(7,10,16,0.34) 100%), linear-gradient(180deg, rgba(7,10,16,0.35) 0%, rgba(7,10,16,0.18) 38%, rgba(7,10,16,0.68) 100%)"
+        else "radial-gradient(circle at 50% 48%, rgba(6,9,15,0.82) 0%, rgba(6,9,15,0.62) 56%, rgba(6,9,15,0.34) 100%), linear-gradient(180deg, rgba(6,9,15,0.36) 0%, rgba(6,9,15,0.22) 38%, rgba(6,9,15,0.74) 100%)"
     )
-    badge_size = "11.5px" if len(cfg["badge"]) > 26 else "12.5px"
+    badge_font = "15.5px" if len(cfg["badge"]) > 18 else "17px"
     return f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -148,7 +133,7 @@ def build_square_html(cfg):
     width: 512px;
     height: 512px;
     overflow: hidden;
-    background: #090c12;
+    background: #080b10;
     font-family: 'NotoSansKR', 'Malgun Gothic', sans-serif;
   }}
   .canvas {{
@@ -163,7 +148,7 @@ def build_square_html(cfg):
     height: 100%;
     object-fit: cover;
     object-position: {bg_pos};
-    filter: contrast(1.06) saturate(1.05);
+    filter: contrast(1.06) saturate(1.06);
   }}
   .scrim {{
     position: absolute;
@@ -173,27 +158,21 @@ def build_square_html(cfg):
   .glow {{
     position: absolute;
     inset: 0;
-    background: radial-gradient(circle at 50% 45%, {cfg['glow']} 0%, transparent 64%);
+    background: radial-gradient(circle at 50% 52%, {cfg['glow']} 0%, transparent 62%);
   }}
   .frame-outer {{
     position: absolute;
-    inset: 14px;
-    border: 1.5px solid rgba({cfg['accent_rgb']}, 0.52);
+    inset: 12px;
+    border: 2px solid rgba({cfg['accent_rgb']}, 0.62);
     border-radius: 14px;
     box-shadow: inset 0 0 28px rgba(0, 0, 0, 0.55);
-  }}
-  .frame-inner {{
-    position: absolute;
-    inset: 20px;
-    border: 1px solid rgba(255, 255, 255, 0.10);
-    border-radius: 10px;
   }}
   .content {{
     position: relative;
     z-index: 2;
     width: 512px;
     height: 512px;
-    padding: 38px 34px 32px;
+    padding: 28px 26px 24px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -203,70 +182,74 @@ def build_square_html(cfg):
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 7px 18px;
+    padding: 7px 20px;
     border-radius: 999px;
     background: {cfg['accent']};
     color: {cfg['pill_fg']};
-    font-size: {badge_size};
-    font-weight: 800;
-    letter-spacing: 0.08em;
-    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.55), 0 0 18px rgba({cfg['accent_rgb']}, 0.35);
-    margin-top: 10px;
+    font-size: {badge_font};
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.65), 0 0 20px rgba({cfg['accent_rgb']}, 0.42);
   }}
   .eyebrow {{
-    margin-top: 26px;
-    font-size: 15px;
-    font-weight: 700;
-    letter-spacing: 0.28em;
-    color: #D9E2F0;
-    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+    margin-top: 14px;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.24em;
+    color: #DCE5F4;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.95);
   }}
-  .title {{
+  .hero-stack {{
     margin-top: 8px;
-    font-size: 42px;
-    line-height: 1.15;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }}
+  .hero-l1 {{
+    font-size: 98px;
+    line-height: 1.02;
     font-weight: 900;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.04em;
     color: #FFFFFF;
-    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.95), 0 1px 3px rgba(0, 0, 0, 0.9);
+    text-shadow: 0 6px 24px rgba(0, 0, 0, 0.95), 0 2px 5px rgba(0, 0, 0, 0.95);
+  }}
+  .hero-l2 {{
+    margin-top: 2px;
+    font-size: 98px;
+    line-height: 1.02;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    color: {cfg['accent']};
+    text-shadow: 0 6px 26px rgba(0, 0, 0, 0.96), 0 0 26px rgba({cfg['accent_rgb']}, 0.32);
   }}
   .divider {{
-    width: 248px;
-    height: 2px;
-    margin: 20px 0 18px;
-    background: linear-gradient(90deg, transparent 0%, rgba({cfg['accent_rgb']}, 0.95) 25%, {cfg['accent']} 50%, rgba({cfg['accent_rgb']}, 0.95) 75%, transparent 100%);
+    width: 220px;
+    height: 3px;
+    margin: 14px 0 12px;
+    background: linear-gradient(90deg, transparent 0%, {cfg['accent']} 50%, transparent 100%);
   }}
   .sub {{
-    font-size: 28px;
-    line-height: 1.2;
-    font-weight: 800;
-    letter-spacing: -0.015em;
-    color: {cfg['accent']};
-    text-shadow: 0 3px 16px rgba(0, 0, 0, 0.95);
-  }}
-  .tags {{
-    margin-top: 18px;
-    padding: 8px 18px;
+    padding: 7px 22px;
     border-radius: 10px;
-    background: rgba(9, 13, 20, 0.78);
-    border: 1px solid rgba({cfg['accent_rgb']}, 0.32);
-    color: #EFF4FB;
-    font-size: 14.5px;
-    font-weight: 600;
-    letter-spacing: -0.01em;
+    background: rgba(8, 11, 18, 0.84);
+    border: 1px solid rgba({cfg['accent_rgb']}, 0.40);
+    font-size: 25px;
+    line-height: 1.18;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: #FFFFFF;
     white-space: nowrap;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.55);
   }}
   .footer {{
     margin-top: auto;
-    padding: 6px 16px;
+    padding: 5px 16px;
     border-radius: 999px;
-    background: rgba(8, 11, 17, 0.84);
+    background: rgba(8, 11, 17, 0.88);
     border: 1px solid rgba(255, 255, 255, 0.16);
-    color: #C7D3E3;
-    font-size: 12.5px;
-    font-weight: 600;
-    letter-spacing: 0.01em;
+    color: #D2DCEB;
+    font-size: 14.5px;
+    font-weight: 700;
   }}
 </style>
 </head>
@@ -276,14 +259,15 @@ def build_square_html(cfg):
     <div class="scrim"></div>
     <div class="glow"></div>
     <div class="frame-outer"></div>
-    <div class="frame-inner"></div>
     <div class="content">
       <div class="badge">{html.escape(cfg['badge'])}</div>
-      <div class="eyebrow">{html.escape(cfg['eyebrow'])}</div>
-      <h1 class="title">{html.escape(cfg['title'])}</h1>
+      <div class="eyebrow">THE EXECUTIVE</div>
+      <div class="hero-stack">
+        <div class="hero-l1">한국어</div>
+        <div class="hero-l2">개선</div>
+      </div>
       <div class="divider"></div>
       <div class="sub">{html.escape(cfg['sub'])}</div>
-      <div class="tags">{html.escape(cfg['tags'])}</div>
       <div class="footer">{html.escape(cfg['footer'])}</div>
     </div>
   </div>
@@ -327,16 +311,16 @@ def build_banner_html():
     background: linear-gradient(
       180deg,
       rgba(7, 10, 16, 0.14) 0%,
-      rgba(7, 10, 16, 0.28) 32%,
-      rgba(7, 10, 16, 0.78) 48%,
-      rgba(7, 10, 16, 0.88) 78%,
-      rgba(7, 10, 16, 0.92) 100%
+      rgba(7, 10, 16, 0.30) 30%,
+      rgba(7, 10, 16, 0.80) 46%,
+      rgba(7, 10, 16, 0.90) 78%,
+      rgba(7, 10, 16, 0.94) 100%
     );
   }}
   .frame {{
     position: absolute;
     inset: 16px;
-    border: 1.5px solid rgba(232, 193, 90, 0.35);
+    border: 1.5px solid rgba(244, 206, 106, 0.38);
     border-radius: 12px;
     pointer-events: none;
   }}
@@ -344,8 +328,8 @@ def build_banner_html():
     position: absolute;
     left: 140px;
     right: 140px;
-    top: 268px;
-    bottom: 34px;
+    top: 248px;
+    bottom: 28px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -355,37 +339,37 @@ def build_banner_html():
   .badge {{
     display: inline-flex;
     align-items: center;
-    padding: 8px 22px;
+    padding: 7px 22px;
     border-radius: 999px;
-    background: linear-gradient(135deg, #F3CE68 0%, #D9A938 100%);
+    background: linear-gradient(135deg, #F4CE6A 0%, #D9A938 100%);
     color: #141005;
-    font-size: 14px;
-    font-weight: 800;
+    font-size: 14.5px;
+    font-weight: 900;
     letter-spacing: 0.12em;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.65), 0 0 24px rgba(232, 193, 90, 0.35);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.65), 0 0 24px rgba(244, 206, 106, 0.35);
   }}
   .title {{
-    margin-top: 16px;
-    font-size: 64px;
-    line-height: 1.12;
+    margin-top: 12px;
+    font-size: 86px;
+    line-height: 1.08;
     font-weight: 900;
-    letter-spacing: -0.025em;
+    letter-spacing: -0.03em;
     color: #FFFFFF;
-    text-shadow: 0 6px 24px rgba(0, 0, 0, 0.95), 0 2px 4px rgba(0, 0, 0, 0.9);
+    text-shadow: 0 6px 26px rgba(0, 0, 0, 0.96), 0 2px 5px rgba(0, 0, 0, 0.95);
   }}
   .title .accent {{
     color: #F4CE6A;
   }}
   .subtitle {{
-    margin-top: 12px;
-    font-size: 22px;
-    font-weight: 600;
-    color: #E2E9F4;
-    letter-spacing: -0.01em;
+    margin-top: 10px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #E6EDF7;
+    letter-spacing: -0.015em;
     text-shadow: 0 3px 14px rgba(0, 0, 0, 0.95);
   }}
   .chips {{
-    margin-top: 24px;
+    margin-top: 22px;
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 14px;
@@ -397,9 +381,9 @@ def build_banner_html():
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 12px 10px;
+    padding: 11px 10px;
     border-radius: 10px;
-    background: rgba(11, 15, 24, 0.86);
+    background: rgba(11, 15, 24, 0.88);
     border: 1px solid rgba(255, 255, 255, 0.12);
     border-top: 3px solid var(--c);
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55);
@@ -413,19 +397,18 @@ def build_banner_html():
   .chip .name {{
     margin-top: 3px;
     font-size: 16.5px;
-    font-weight: 700;
+    font-weight: 800;
     color: #F8FAFC;
   }}
   .trust {{
-    margin-top: 18px;
+    margin-top: 16px;
     padding: 7px 22px;
     border-radius: 999px;
     background: rgba(8, 11, 17, 0.88);
-    border: 1px solid rgba(232, 193, 90, 0.28);
+    border: 1px solid rgba(244, 206, 106, 0.30);
     font-size: 14px;
     font-weight: 600;
     color: #CBD5E1;
-    letter-spacing: 0.01em;
   }}
 </style>
 </head>
@@ -435,16 +418,16 @@ def build_banner_html():
     <div class="scrim"></div>
     <div class="frame"></div>
     <div class="hero">
-      <div class="badge">THE EXECUTIVE: MOVIE INDUSTRY TYCOON · STEAM WORKSHOP 4종 통합</div>
-      <h1 class="title">한국어 개선 패치 <span class="accent">완전판</span></h1>
-      <div class="subtitle">메뉴 · 핵심 UI · 사건 · IP · 할리우드 · 차이나우드 — 총 9,397행 전면 교정</div>
+      <div class="badge">THE EXECUTIVE · STEAM WORKSHOP 4종 통합 패치</div>
+      <h1 class="title">한국어 <span class="accent">개선</span></h1>
+      <div class="subtitle">메뉴 · UI · 사건 · IP · 할리우드 · 차이나우드 총 9,397행</div>
       <div class="chips">
-        <div class="chip" style="--c:#E8C15A;"><span class="num">MODULE 1/4</span><span class="name">1/4 코어 (27)</span></div>
-        <div class="chip" style="--c:#4ADE80;"><span class="num">MODULE 2/4</span><span class="name">2/4 핵심 UI/IP (1,604)</span></div>
-        <div class="chip" style="--c:#FB7185;"><span class="num">MODULE 3/4</span><span class="name">3/4 할리우드 (1,343)</span></div>
-        <div class="chip" style="--c:#FBBF24;"><span class="num">MODULE 4/4</span><span class="name">4/4 차이나우드 (6,423)</span></div>
+        <div class="chip" style="--c:#F4CE6A;"><span class="num">MODULE 1/4</span><span class="name">코어 메뉴 (27)</span></div>
+        <div class="chip" style="--c:#4ADE80;"><span class="num">MODULE 2/4</span><span class="name">핵심 UI/IP (1,604)</span></div>
+        <div class="chip" style="--c:#FB7185;"><span class="num">MODULE 3/4</span><span class="name">할리우드 (1,343)</span></div>
+        <div class="chip" style="--c:#FBBF24;"><span class="num">MODULE 4/4</span><span class="name">차이나우드 (6,423)</span></div>
       </div>
-      <div class="trust">게임 기본 1,986자 정적 폰트 무결점 검증 · 원본 Data/ 무수정 · 선택형 BepInEx 동적 폰트 지원</div>
+      <div class="trust">1,986자 정적 폰트 0깨짐 검증 · 원본 Data/ 무수정 · 선택형 BepInEx 동적 폰트 지원</div>
     </div>
   </div>
 </body>
