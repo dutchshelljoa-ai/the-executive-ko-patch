@@ -1,0 +1,4 @@
+{
+    "title": "[한국어 개선 패치 3/4] 할리우드 영화 & 배급사 (Korean Improvement - Hollywood)",
+    "description": "The Executive 한국어 개선 패치 4종 컬렉션 중 [3/4 할리우드] 모듈입니다.\n- 바닐라에서 로마자·미번역·LLM 설명문·한자 혼입으로 파손된 할리우드 영화 제목 1,289편 전면 복구\n- 미국 패러디 배급사 62곳 한국어화 및 감독 이름 버그 1건 수정\n- 1,986자 정적 폰트 무결점 검증 완료 (창작마당 단독 사용 가능)\n\n※ 선택형 BepInEx 동적 폰트 애드온 & 안내: https://github.com/dutchshelljoa-ai/the-executive-ko-patch"
+}

@@ -1,0 +1,4 @@
+{
+    "title": "[한국어 개선 패치 4/4] 차이나우드 전면 한글화 (Korean Improvement - Chinawood)",
+    "description": "The Executive 한국어 개선 패치 4종 컬렉션 중 [4/4 차이나우드] 모듈입니다.\n- 바닐라에서 100% 영문 미번역 상태였던 차이나우드 영화 6,375편 전면 한글화 (중문 원제·영제 대조 번역)\n- 중국 배급사 62곳 한국어화\n- 1,986자 정적 폰트 무결점 검증 완료 (창작마당 단독 사용 가능)\n\n※ 선택형 BepInEx 동적 폰트 애드온 & 안내: https://github.com/dutchshelljoa-ai/the-executive-ko-patch"
+}

@@ -1,0 +1,4 @@
+{
+    "title": "[한국어 개선 패치 1/4] 코어 메뉴 & 설정 (Korean Improvement - Core)",
+    "description": "The Executive 한국어 개선 패치 4종 컬렉션 중 [1/4 코어] 모듈입니다.\n- 메인 메뉴, 난이도, 설정, 모드 관리자 UI 오타/오역/이스케이프 오류 수정\n- 언어 설정 '한국인' -> '한국어' 교정\n- 1,986자 정적 폰트 무결점 검증 완료 (창작마당 단독 사용 가능)\n\n※ 4개 모듈(Core / Shared / Hollywood / Chinawood)을 모두 구독·활성화하면 전체 개선 패치가 적용됩니다.\n※ 선택형 BepInEx 동적 폰트 & UX 애드온(11,172자 한글 입력·한국식 날짜·자동 조사): https://github.com/dutchshelljoa-ai/the-executive-ko-patch"
+}

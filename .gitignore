@@ -1,0 +1,20 @@
+# Local build dependencies & compiled outputs
+bepinex_plugin/deps/
+bepinex_plugin/out/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Intermediate source extracts & translation chunks (contains raw game source strings)
+work/
+
+# Release ZIPs & checksums are published as GitHub Release assets
+release/*.zip
+release/SHA256SUMS.txt
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

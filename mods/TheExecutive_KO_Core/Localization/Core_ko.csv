@@ -1,0 +1,46 @@
+﻿id,ko
+MainMenu.Endless.ComingSoon,"무한 모드
+곧 출시 예정!"
+MainMenu.Endless.Available,"무한 모드
+이용 가능!"
+MainMenu.AutoSave.ComingSoon,"자동 저장
+곧 출시!"
+MainMenu.AutoSave.Available,"자동 저장
+이용 가능!"
+MainMenu.IPMarketplace.ComingSoon,"IP 마켓플레이스
+곧 출시!"
+MainMenu.IPMarketplace.Available,IP 마켓플레이스 이용 가능!
+Settings.Language.ko,한국어
+Difficulty.Hard,"<b>어려움</b>
+일반 대출"
+Difficulty.vHard,"<b>매우 어려움</b>
+일반 대출"
+Difficulty.Sandbox,"<b>샌드박스</b>
+자금 무제한"
+Difficulty.Sandbox-desc,"돈은 환상에 불과합니다. 진정한 재산은 창의력입니다!
+시작 자금: <b>무제한</b>
+시작 시점의 소재 개수: <b>모든 소재 잠금 해제</b>
+시작 연구 포인트: <b>50,000</b>
+진행 목표 안내 없음"
+Hollywood.Description,"미국 영화 산업의 중심지로 발을 내딛으세요. 인력, 배급사, 경쟁사 모두 할리우드를 바탕으로 합니다."
+Chinawood.Description,"베이징에 스튜디오를 열고 현지 영화 산업을 뒤흔들 준비를 하세요. 인력, 배급사, 경쟁사 모두 중국 시장을 바탕으로 합니다."
+Mods.Context.Hollywood,할리우드
+Mods.Context.Chinawood,차이나우드
+TT.Mods.Invalid.Content,"모드에 Steam에서 요구하는 모든 에셋(설명, 아이콘 등)이 포함되어 있지 않습니다. 자세한 내용은 모드 안내 문서를 확인하세요."
+TT.Mods.Failure.Content,이 모드를 업로드하는 중 오류가 발생했습니다. 자세한 오류 정보는 로그 파일을 확인하세요.
+TT.Mods.MoveFirst.Header,첫 번째 위치로 이동
+TT.Mods.MoveLast.Header,마지막 위치로 이동
+Mods.List.Header,로컬 / Steam 창작마당 모드
+Mod.SubscribeNote,팁: 게임 실행 중에 모드를 구독하셨나요? 게임을 재시작하면 이곳에 표시됩니다!
+MainMenu.Sandbox.Available,"샌드박스 모드
+이용 가능!"
+HUD.SaveDelete.Label,"계속 진행하시겠습니까?
+이 슬롯의 저장 데이터가 영구적으로 삭제됩니다."
+MainMenu.Metasave.Available,"메타세이브
+이용 가능!"
+Telemetry.description,"안녕하세요! <b>The Executive</b>의 개선에 도움을 주시면 감사하겠습니다!
+익명으로 제공되는 게임 데이터를 공유해 주시면 플레이어 경험을 개선하는 데 큰 도움이 됩니다. 게임 밸런스를 조정하고, 온보딩을 강화하며, 게임 기능을 개선하는 데 활용됩니다.
+개인 정보는 수집하지 않으며 설정 메뉴에서 언제든지 게임 데이터 공유를 중지할 수 있습니다."
+MainMenu.Synopses,"나만의 시놉시스
+작성 가능!"
+Mods.Context.core,코어

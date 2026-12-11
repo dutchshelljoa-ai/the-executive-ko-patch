@@ -1,0 +1,35 @@
+The Executive Korean Improvement Patch (방식 B)
+
+This repository and its GitHub Release packages contain NO original game
+executables and NO original game Data/ files. Only diff-based Korean
+localization overrides, custom 512x512 Steam preview images, C# BepInEx
+plugin source code, build/validation scripts, and installation helpers
+are distributed here.
+
+All custom localization patches, scripts, and C# plugin source code
+(bepinex_plugin/Plugin.cs) are licensed under the MIT License (see LICENSE).
+
+------------------------------------------------------------------------
+Third-Party Components Bundled Only in Optional Release Archive
+(`TheExecutive_KO_DynamicFont_BepInEx_v1.0.zip`)
+------------------------------------------------------------------------
+
+1. BepInEx 5.4.23.5 (win_x64)
+   License: GNU Lesser General Public License v2.1 (LGPL-2.1)
+   Upstream: https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5
+   Official Archive: BepInEx_win_x64_5.4.23.5.zip
+   Official ZIP SHA-256:
+   82f9878551030f54657792c0740d9d51a09500eeae1fba21106b0c441e6732c4
+
+2. UnityDoorstop (bundled inside BepInEx 5.4.23.5)
+   License: GNU Lesser General Public License v2.1 (LGPL-2.1)
+   Upstream: https://github.com/NeighTools/UnityDoorstop
+
+3. HarmonyX / MonoMod (bundled inside BepInEx 5.4.23.5)
+   License: MIT License
+   Upstream: https://github.com/BepInEx/HarmonyX
+   Upstream: https://github.com/MonoMod/MonoMod
+
+Built plugin DLL inside `TheExecutive_KO_DynamicFont_BepInEx_v1.0.zip`
+(`BepInEx/plugins/TheExecutive_KO_DynamicFont.dll`) is compiled solely from
+`bepinex_plugin/Plugin.cs` in this repository.

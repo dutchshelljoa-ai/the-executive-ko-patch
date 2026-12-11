@@ -1,0 +1,4 @@
+{
+    "title": "[한국어 개선 패치 2/4] 핵심 UI · 튜토리얼 · IP (Korean Improvement - Shared)",
+    "description": "The Executive 한국어 개선 패치 4종 컬렉션 중 [2/4 핵심 UI & 시스템] 모듈입니다.\n- 핵심 용어 통일 (소다미터/소다 점수, 평판, 무한 모드, 로미상, 박스 오피스, 평론가)\n- 번역 누락, 깨진 플레이스홀더({movie title}), 하드코딩(TIM), 어색한 기계번역 사건·IP·튜토리얼 전면 교정\n- IP 라이선스(1,613행) 및 샌드박스 영화(로켓 펜던트 오역 등) 다듬기\n- 1,986자 정적 폰트 무결점 검증 완료 (창작마당 단독 사용 가능)\n\n※ 선택형 BepInEx 동적 폰트 애드온 & 안내: https://github.com/dutchshelljoa-ai/the-executive-ko-patch"
+}
